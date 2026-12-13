@@ -1,0 +1,5 @@
+neg_threshold,n_negative,share_%,max_neg_in_30d,flagged
+1.0,147,6.7,4,"eric.bass@enron.com, patti.thompson@enron.com"
+1.5,110,5.0,3,none
+2.0,69,3.1,2,none
+2.5,47,2.1,2,none
